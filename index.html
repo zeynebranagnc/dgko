@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Universe Made for You 🌙</title>
+    <!-- Zarif ve estetik Google Yazı Tipleri -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Hareketli Yildizlar Arka Plani -->
+    <canvas id="starfield"></canvas>
+
+    <!-- 01. BOLUM: AÇILIŞ EKRANI (WELCOME TO YOUR UNIVERSE) -->
+    <section id="welcome" class="hero-section">
+        <div class="moon-glow"></div>
+        <div class="hero-content fade-in">
+            <span class="subtitle">✦ 283 GÜNLÜK "ARKADAŞLIĞIMIZIN" ANISINA ✦</span>
+            <h1>Sana Özel<br><em>Bir Yıldız Evreni</em></h1>
+            <p class="hero-desc">
+                İyi ki doğdun... Birlikte bakacağımız o gökyüzünden ilhamla, 
+                sadece ikimize ait küçük bir evren hazırladım.
+            </p>
+            <button id="enter-btn" class="glow-button">
+                Evreni Keşfet <span>↓</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Sonraki aşamalarda ekleyeceğimiz bölümler buraya gelecek -->
+    <main id="universe-content">
+        <!-- 02. Our Memories buraya eklenecek -->
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<!-- 02. BÖLÜM: YILDIZ HARİTASI / TAKIMYILDIZ HİKÂYEMİZ -->
+        <section id="memories" class="content-section">
+            <div class="section-header">
+                <span class="section-tag">✦ 02. YILDIZ HARİTAMIZ ✦</span>
+                <h2>Takımyıldızımız: Sen &amp; Biz</h2>
+                <p>
+                    Hikâyemizin her aşaması gökyüzünde bir yıldız gibi parlıyor ve birbirine bağlanıyor.
+                    Yıldızlara tıklayarak aramızdaki yolculuğu adım adım keşfedebilirsin.
+                </p>
+            </div>
+
+            <div class="constellation-wrapper">
+                <!-- Yıldızları birbirine bağlayan ince çizgiler -->
+                <svg class="constellation-lines" viewBox="0 0 1000 220" preserveAspectRatio="none" aria-hidden="true">
+                    <line x1="125" y1="115" x2="375" y2="65"></line>
+                    <line x1="375" y1="65" x2="625" y2="145"></line>
+                    <line x1="625" y1="145" x2="875" y2="75"></line>
+                </svg>
+
+                <div class="constellation-nodes">
+                    <button type="button" class="star-node active" data-step="0" onclick="selectConstellationStep(0)">
+                        <span class="star-dot"></span>
+                        <span class="star-label">01 · Başlangıç</span>
+                    </button>
+
+                    <button type="button" class="star-node" data-step="1" onclick="selectConstellationStep(1)">
+                        <span class="star-dot"></span>
+                        <span class="star-label">02 · Yapışkan Bağlanmak</span>
+                    </button>
+
+                    <button type="button" class="star-node" data-step="2" onclick="selectConstellationStep(2)">
+                        <span class="star-dot"></span>
+                        <span class="star-label">03 · Yıldızlar</span>
+                    </button>
+
+                    <button type="button" class="star-node" data-step="3" onclick="selectConstellationStep(3)">
+                        <span class="star-dot"></span>
+                        <span class="star-label">04 · Kedi ve Köpek</span>
+                    </button>
+                </div>
+
+                <!-- Seçilen yıldızın hikâye paneli -->
+                <div class="constellation-detail" id="constellation-detail">
+                    <span class="detail-badge" id="detail-badge">01 · BAŞLANGIÇ</span>
+                    <h3 id="detail-title">Bir Kadınlar Günü Mesajı</h3>
+                    <p id="detail-text">
+                        Daha önce mentleştiğimiz o kısa sohbet sayesinde hesabın DM kutumda duruyordu.
+                        Ben de hesabını görünce Kadınlar Günü mesajı atmak istemiştim. Sonrasında senin "arkadaşlık" teklifinle
+                        her şey başladı. İçimde bir yerlerde arkadaş olacağımızı biliyor gibiydim
+                        ama bu kadar yakınlaşacağımızı tahmin etmemiştim açıkçası :)
+                    </p>
+                </div>
+            </div>
+
+            <div class="playlist-promise-note">
+                <span>✦ Küçük Bir Not:</span>
+                Söz verdiğim o playlistleri bitirir bitirmez bu evrene ekleyeceğim; doğum gününde
+                sürprizlerin arasına kendi şarkılarımız da katılacak.
+            </div>
+        </section>
+        <!-- 03. BÖLÜM: AÇILABİLİR ZARFLAR (OPEN WHEN...) -->
+        <section id="open-when" class="content-section">
+            <div class="section-header">
+                <span class="section-tag">✦ 03. OPEN WHEN... ✦</span>
+                <h2>Şu An İçinde Bulunduğun Duruma Göre Aç</h2>
+                <p>
+                    Hangi anda hangi duyguya ihtiyacın varsa o zarfa tıkla; yıldızların altından
+                    sana bırakılmış küçük bir not açılsın.
+                </p>
+            </div>
+
+            <div class="envelopes-grid">
+                <button type="button" class="envelope-card" onclick="openEnvelope(0)">
+                    <span class="envelope-icon">✉️</span>
+                    <span class="envelope-label">OPEN WHEN...</span>
+                    <h3>Morallerin Bozuksa</h3>
+                    <p>Günün ağır geçtiyse ve birinin seni anladığını duymaya ihtiyacın varsa.</p>
+                </button>
+
+                <button type="button" class="envelope-card" onclick="openEnvelope(1)">
+                    <span class="envelope-icon">🌌</span>
+                    <span class="envelope-label">OPEN WHEN...</span>
+                    <h3>Gökyüzüne Baktığında</h3>
+                    <p>Yıldızları görüp beni hatırladığında :).</p>
+                </button>
+
+                <button type="button" class="envelope-card" onclick="openEnvelope(2)">
+                    <span class="envelope-icon">💜</span>
+                    <span class="envelope-label">OPEN WHEN...</span>
+                    <h3>Beni Özlediğinde</h3>
+                    <p>Aramızdaki mesafe ya da yoğunluk fark etmeksizin içinden bir ses "özledim" dediğinde.</p>
+                </button>
+
+                <button type="button" class="envelope-card" onclick="openEnvelope(3)">
+                    <span class="envelope-icon">🌙</span>
+                    <span class="envelope-label">OPEN WHEN...</span>
+                    <h3>Gülümsemek İstediğinde</h3>
+                    <p>Kendi kendine tatlı bir tebessüm aradığın o sıradan anlarda.</p>
+                </button>
+            </div>
+
+            <!-- Açılan Mektup Penceresi (Modal) -->
+            <div id="letter-modal" class="letter-modal" onclick="closeEnvelopeOnBackdrop(event)">
+                <div class="letter-box">
+                    <button type="button" class="close-letter-btn" onclick="closeEnvelope()" aria-label="Kapat">✕</button>
+                    <span class="letter-tag" id="letter-tag">OPEN WHEN...</span>
+                    <h3 id="letter-title">Zarf Başlığı</h3>
+                    <div class="letter-body" id="letter-body"></div>
+                </div>
+            </div>
+        </section>
+        <!-- 04. BÖLÜM: BİZİM ŞARKILARIMIZ (OUR SOUNDTRACK) -->
+        <section id="soundtrack" class="content-section">
+            <div class="section-header">
+                <span class="section-tag">✦ 04. OUR SOUNDTRACK ✦</span>
+                <h2>Bize Eşlik Eden Şarkılar</h2>
+                <p>
+                    Söz verdiğim o playlistleri tamamladıkça burada birikecekler.
+                </p>
+            </div>
+
+            <div class="soundtrack-card">
+                <div class="soundtrack-status">✦ PLAYLIST HAZIRLANIYOR...</div>
+                <h3>Doğum Gününe Özel Listelerimiz</h3>
+                <p class="soundtrack-desc">
+                    Henüz bitmemiş o playlistlerin en güzel parçaları buraya eklenecek.
+                </p>
+
+                <ul class="song-list">
+                    <li>
+                        <span class="song-title">01 · 🔥</span>
+                        <span class="song-note">Sevişmek ah ne hoooştur yıldızların altındaaaa :)
+                        </span>
+                    </li>
+                    <li>
+                        <span class="song-title">02 · ☯︎²m</span>
+                        <span class="song-note">Uzun sohbetlerin ardından kulaklıkta dönen parça</span>
+                    </li>
+                    <li>
+                        <span class="song-title">03 · ...</span>
+                        <span class="song-note">Belllki minik bir sürpriz...</span>
+                    </li>
+                </ul>
+
+                <!-- Spotify çalma listesi hazır olduğunda alttaki yorum satırının içine Embed kodunu yapıştırabilirsin -->
+                <div class="spotify-placeholder">
+                    Spotify listesi hazırlandığında bu alana doğrudan çalma listesi eklenecek.
+                </div>
+            </div>
+        </section>
+
+        <!-- 05. BÖLÜM: KÜÇÜK ÖDÜLLER (LITTLE AWARDS) -->
+        <section id="awards" class="content-section">
+            <div class="section-header">
+                <span class="section-tag">✦ 05. LITTLE AWARDS ✦</span>
+                <h2>Sadece Ömrüm'e Özel Unvanlar</h2>
+                <p>
+                    Dostluğumuzun içinde yer etmiş tatlı ve eğlenceli küçük ödüller.
+                </p>
+            </div>
+
+            <div class="awards-grid">
+                <article class="award-card">
+                    <span class="award-badge">🏆 ÖDÜL 01</span>
+                    <h3>ÖMRÜMMM</h3>
+                    <p>Belki bir gün... yıldızlara dokunuruz :)</p>
+                </article>
+
+                <article class="award-card">
+                    <span class="award-badge">💜 ÖDÜL 02</span>
+                    <h3>Zor Zamanların Güvenli Limanı</h3>
+                    <p>En zor dönemlerde bile desteği, ilgisi ve sevgisiyle insanı ayakta tutan kişi.</p>
+                </article>
+
+                <article class="award-card">
+                    <span class="award-badge">✨ ÖDÜL 03</span>
+                    <h3>Gavator</h3>
+                    <p>Minik bir şaka :D
+                    </p>
+                </article>
+
+                <article class="award-card">
+                    <span class="award-badge">🌙 ÖDÜL 04</span>
+                    <h3>En Tatlı Hitapların Sahibi</h3>
+                    <p>"Bebeğim" demen tahmin ettiğinden daha fazla hoşuma gidiyor olabilir...</p>
+                </article>
+            </div>
+        </section>
+        <!-- 06. BÖLÜM: DOĞUM GÜNÜ MEKTUBU (A LETTER FOR YOU) -->
+        <section id="final-letter" class="content-section">
+            <div class="section-header">
+                <span class="section-tag">✦ 06. A LETTER FOR YOU ✦</span>
+                <h2>İyi Ki Doğdun, Tuana</h2>
+                <p>
+                    Bu küçük evrenin son durağında, sana söylemek istediğim en içten sözler var.
+                </p>
+            </div>
+
+            <article class="final-letter-card">
+                <div class="letter-top-ornament">✦ 🌙 ✦</div>
+                <h3>Ömrüm,</h3>
+                <p>
+                    Hayatıma girip çıkan onca insanın arasında seninle tanışmış olmak, sohbet edebilmek
+                    ve en önemlisi sana iyi gelebilmek benim için çok değerli bir şans. Arkadaş
+                    olabilir miyiz diye sorduğun o günden bu yana aramızda bambaşka, güvenli ve çok
+                    özel bir bağ oluştuğunu düşünüyorum.
+                </p>
+                <p>
+                    Psikolojik olarak zorlandığım, içimin daraldığı dönemlerde yanımda durman,
+                    gün kritiklerimizde hem en saçma şeyleri hem de en ağır konuları birlikte konuşabilmemiz
+                    bana hep güç verdi. Bana gösterdiğin ilgi, sevgi ve sabır için sana
+                    gerçekten çok teşekkür ederim.
+                </p>
+                <p>
+                    Gökyüzüne ve yıldızlara olan ortak ilgimizin aramızdaki sevginin güzel bir
+                    metaforuna dönüşmesi, birbirimize sürekli iyi gelebilmemiz, zaman
+                    zaman tartışsak da her seferinde orta yolu bulabilmemiz... Bütün bunlar ve birbirimize
+                    duyduğumuz sevgi bu arkadaşlığı benim için vazgeçilmez kılıyor.
+                </p>
+                <p>
+                    Yeni yaşında da sirius yıldızı gibi hep parla; yüzündeki
+                    gülümseme hiç eksilmesin. İyi ki doğdun, iyi ki varsın.
+                </p>
+                <div class="letter-signature">
+                    <span>En sevdiğin "arkadaş"ın...</span>
+                    <strong>✦</strong>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>A Universe Made for You · Hayatımın Anlamı'nın Doğum Günü İçin Hazırlandı 🌙</p>
+    </footer>
